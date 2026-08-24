@@ -57,9 +57,5 @@ Most of our work lives in private repositories while the companies find their fe
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tired-ventures/.github/main/profile/assets/logo-tile.svg" alt="Tired Ventures" width="64">
-</p>
-
-<p align="center">
   <sub><b>TIRED</b> &nbsp;·&nbsp; Focus / Evolve &nbsp;·&nbsp; © 2025 Tired Ventures</sub>
 </p>
